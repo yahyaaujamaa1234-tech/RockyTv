@@ -1,0 +1,15 @@
+/build/
+.dart_tool/
+.packages
+.pub/
+.idea/
+*.iml
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# Android
+/android/.gradle
+
+# iOS
+ios/Flutter/Flutter.podspec
+Pods/
